@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "717966309933",
+    "project_id": "uminotas-a37c3",
+    "storage_bucket": "uminotas-a37c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717966309933:android:c5bff644d584e06fef96a4",
+        "android_client_info": {
+          "package_name": "com.example.uminotas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFsaYx18K-k1OihdvHtQRlB_U01VWmZsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
